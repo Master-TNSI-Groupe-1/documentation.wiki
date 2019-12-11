@@ -14,7 +14,7 @@
 |  Tristan  |                 |     X    |         |        |                   |      |
 |   Amine   |                 |     X    |         |        |                   |      |
 |    Remy   |                 |          |    X    |        |                   |      |
-|   Anass   |                 |          |    X    |        |                   |      |
+|   Anass   |                 |     X    |         |        |                   |      |
 |   Thomas  |                 |          |         |    X   |                   |      |
 |  Marceau  |                 |          |         |    X   |                   |      |
 | Adrien J. |                 |          |         |    X   |                   |      |
