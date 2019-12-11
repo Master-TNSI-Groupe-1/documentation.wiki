@@ -22,6 +22,7 @@
 |   Maxime  |                 |          |         |        |         X         |      |
 | Adrien D. |                 |          |         |        |         X         |      |
 |  Ghislain |                 |          |         |        |         X         |   X  |
+|  Franck   |                 |          |         |    X   |                   |      |
 
 ## Plannig
 En semaine de cours, point quotidien à 9h30. 
