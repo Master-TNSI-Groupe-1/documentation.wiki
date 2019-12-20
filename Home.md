@@ -81,15 +81,35 @@ proposition pour cette partie afin de vous différencier des projets concurrents
 - Autres en fonction des besoins et des disponibilités (tablettes, capteurs, casque de RV)
 
 
-## Conception répondant à la problématique : Comment faisons nous si l'utilisateur à la géolocalisation activé et que le lieu dans lequel l'utilisateur entre possède un capteur. Pour ne pas incrémenté le flux instantanée de 2 au lieu de 1.
 
-Conception gestion des deux points d'entrée de données 
-GPS/Capteur.
+## Conception gestion des deux points d'entrée de données GPS/Capteur.
+
+Conception qui répond a la problématique : 
+
+Comment faisons nous si l'utilisateur à la géolocalisation activé et que le lieu dans lequel l'utilisateur entre possède un capteur. Pour ne pas incrémenté le flux instantanée du lieu de 2 mais de 1.
+
 
 -- #### DÉBUT PROCÉDURE #### -- 
 
-## ACTION APP MOBILE ##
+-- ## ACTION APP MOBILE ##
 L'utilisateur s'abonne au flux de détection de changement de géolocalisation.
 Lorsque l'on detect un changement de géolocalisation, on indique via les websocket (pour limiter la consommation d'énergie que provoquerais le pull request) notre position actuelle au serveur WEB SOCKET.
+
+-- ## ACTION SERVER WEB SOCKET ##
+Le serveur reçoit cette géolocalisation & les infos concernant l'émetteur.
+- Nous faisons un GET de tous les lieus de la BDD.
+# Voir avec le gestionnaire BDD si on ne peut pas optimiser l'instruction ci-dessus avec une procédure stocké.
+
+- On les parcours tous.
+  - On récupère la zone de géolocalisation appartenant au lieux courant
+  - On regarde si notre géolocalisation (fournis par l'utilisateur) est comprise dans la zone de geolocalisation fournis par le lieux courant. (voir #GEOPOS_ALGO)
+
+  - Si notre position est a l'interieur de cette zone. 
+    - Si le lieu detecté ne contiens pas de CAPTEUR
+         - on incrémente le compteur instantané.
+         - on sauvegarde la présence de l'utilisateur X dans le lieu Y dans un mapping local
+    - Si la localisation détecte contiens un CAPTEUR
+         - on incrémente PAS le compteur instantané -> on le laisse l'utilisateur ce diriger vers le CAPTEUR
+
 
 
