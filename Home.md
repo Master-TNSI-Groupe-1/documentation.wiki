@@ -112,5 +112,12 @@ Le serveur reçoit cette géolocalisation & les infos concernant l'émetteur.
     - Si la localisation détecte contiens un CAPTEUR
          - on incrémente PAS le compteur instantané -> on le laisse l'utilisateur ce diriger vers le CAPTEUR
 
+  - Si notre position est à l'extérieur de la zone
+    - On regarde si l'utilisateur est sauvegardé dans le mapping local 
+    - Si l'utilisateur est présent dans le mapping local 
+       - On récupère le lieu.
+       - On décrémente le compteur instantané.
+       - On supprime du mapping local l'utilisateur.
+
 ## FIN PROCEDURE
 
