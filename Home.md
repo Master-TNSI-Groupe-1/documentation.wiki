@@ -79,3 +79,17 @@ proposition pour cette partie afin de vous différencier des projets concurrents
 - Apple TV
 - Amazon Echo
 - Autres en fonction des besoins et des disponibilités (tablettes, capteurs, casque de RV)
+
+
+## Conception répondant à la problématique : Comment faisons nous si l'utilisateur à la géolocalisation activé et que le lieu dans lequel l'utilisateur entre possède un capteur. Pour ne pas incrémenté le flux instantanée de 2 au lieu de 1.
+
+Conception gestion des deux points d'entrée de données 
+GPS/Capteur.
+
+-- #### DÉBUT PROCÉDURE #### -- 
+
+## ACTION APP MOBILE ##
+L'utilisateur s'abonne au flux de détection de changement de géolocalisation.
+Lorsque l'on detect un changement de géolocalisation, on indique via les websocket (pour limiter la consommation d'énergie que provoquerais le pull request) notre position actuelle au serveur WEB SOCKET.
+
+
