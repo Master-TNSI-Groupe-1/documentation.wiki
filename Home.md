@@ -89,7 +89,7 @@ Conception qui répond a la problématique :
 Comment faisons nous si l'utilisateur à la géolocalisation activé et que le lieu dans lequel l'utilisateur entre possède un capteur. Pour ne pas incrémenté le flux instantanée du lieu de 2 mais de 1.
 
 
-## #### DÉBUT PROCÉDURE #### -- 
+## DÉBUT PROCÉDURE
 
 ### ACTION APP MOBILE 
 
@@ -112,5 +112,5 @@ Le serveur reçoit cette géolocalisation & les infos concernant l'émetteur.
     - Si la localisation détecte contiens un CAPTEUR
          - on incrémente PAS le compteur instantané -> on le laisse l'utilisateur ce diriger vers le CAPTEUR
 
-
+## FIN PROCEDURE
 
