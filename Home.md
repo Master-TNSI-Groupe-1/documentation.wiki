@@ -91,11 +91,12 @@ Comment faisons nous si l'utilisateur à la géolocalisation activé et que le l
 
 ## #### DÉBUT PROCÉDURE #### -- 
 
-### ## ACTION APP MOBILE ##
+### ACTION APP MOBILE 
+
 L'utilisateur s'abonne au flux de détection de changement de géolocalisation.
 Lorsque l'on detect un changement de géolocalisation, on indique via les websocket (pour limiter la consommation d'énergie que provoquerais le pull request) notre position actuelle au serveur WEB SOCKET.
 
-### ## ACTION SERVER WEB SOCKET ##
+###  ACTION SERVER WEB SOCKET 
 Le serveur reçoit cette géolocalisation & les infos concernant l'émetteur.
 - Nous faisons un GET de tous les lieus de la BDD.
 -- # Voir avec le gestionnaire BDD si on ne peut pas optimiser l'instruction ci-dessus avec une procédure stocké.
